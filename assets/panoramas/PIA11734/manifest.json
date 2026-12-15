@@ -1,0 +1,56 @@
+{
+  "mission": "phoenix",
+  "id": "PIA11734",
+  "title": "Northern Plains \u00b7 Phoenix",
+  "credit": "NASA/JPL-Caltech/University of Arizona/Texas A&M University",
+  "source": "https://images.nasa.gov/details/PIA11734",
+  "imageUrl": "https://images-assets.nasa.gov/image/PIA11734/PIA11734~orig.jpg",
+  "width": 26642,
+  "height": 6250,
+  "capture": "2008 \u00b7 first weeks after the 25 May landing",
+  "processing": "NASA approximately true-color full-circle mosaic assembled from more than 400 images. No single capture day is assigned.",
+  "type": "pano",
+  "haov": 360,
+  "projection": "published-mosaic",
+  "viewer": "tiled-mosaic",
+  "tileSize": 512,
+  "levels": [
+    {
+      "level": 0,
+      "width": 1666,
+      "height": 391,
+      "extension": "jpg"
+    },
+    {
+      "level": 1,
+      "width": 3331,
+      "height": 781,
+      "extension": "jpg"
+    },
+    {
+      "level": 2,
+      "width": 6661,
+      "height": 1563,
+      "extension": "jpg"
+    },
+    {
+      "level": 3,
+      "width": 13321,
+      "height": 3125,
+      "extension": "jpg"
+    },
+    {
+      "level": 4,
+      "width": 26642,
+      "height": 6250,
+      "extension": "webp"
+    }
+  ],
+  "tileRoot": "assets/panoramas/PIA11734",
+  "src": "assets/panoramas/PIA11734/preview.jpg",
+  "thumb": "assets/panoramas/PIA11734/thumb.jpg",
+  "sourceSha256": "0613f1ce26b10c3ee3951a0b7036917e2e8aae22f8c4302ca2bf5e662f4f716b",
+  "nativeTiles": "lossless WebP crops of decoded NASA JPEG; unchanged source projection and gaps",
+  "initialZoom": 6,
+  "initialCenterY": 0.2
+}

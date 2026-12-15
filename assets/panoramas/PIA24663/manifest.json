@@ -1,0 +1,54 @@
+{
+  "mission": "perseverance",
+  "id": "PIA24663",
+  "title": "Van Zyl Overlook \u00b7 Perseverance",
+  "credit": "NASA/JPL-Caltech/ASU/MSSS",
+  "source": "https://science.nasa.gov/photojournal/mastcam-zs-360-degree-view-of-van-zyl-overlook/",
+  "imageUrl": "https://images-assets.nasa.gov/image/PIA24663/PIA24663~orig.jpg",
+  "width": 23265,
+  "height": 5165,
+  "capture": "15\u201326 Apr 2021 \u00b7 Sols 53\u201364",
+  "processing": "NASA color mosaic. NASA smoothed and expanded sky coverage and filled a few near-field patches from other rover images; this app adds no fill.",
+  "type": "pano",
+  "haov": 360,
+  "projection": "published-mosaic",
+  "viewer": "tiled-mosaic",
+  "tileSize": 512,
+  "levels": [
+    {
+      "level": 0,
+      "width": 1455,
+      "height": 323,
+      "extension": "jpg"
+    },
+    {
+      "level": 1,
+      "width": 2909,
+      "height": 646,
+      "extension": "jpg"
+    },
+    {
+      "level": 2,
+      "width": 5817,
+      "height": 1291,
+      "extension": "jpg"
+    },
+    {
+      "level": 3,
+      "width": 11633,
+      "height": 2583,
+      "extension": "jpg"
+    },
+    {
+      "level": 4,
+      "width": 23265,
+      "height": 5165,
+      "extension": "webp"
+    }
+  ],
+  "tileRoot": "assets/panoramas/PIA24663",
+  "src": "assets/panoramas/PIA24663/preview.jpg",
+  "thumb": "assets/panoramas/PIA24663/thumb.jpg",
+  "sourceSha256": "5df955f61cd471377ade2370d568eb6cf306e25948f24d19b5e980d9efc8e798",
+  "nativeTiles": "lossless WebP crops of decoded NASA JPEG; unchanged source projection and gaps"
+}

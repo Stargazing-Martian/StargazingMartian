@@ -1,0 +1,55 @@
+{
+  "mission": "curiosity",
+  "id": "PIA24626",
+  "title": "Atop Mont Mercou \u00b7 Curiosity",
+  "credit": "NASA/JPL-Caltech/MSSS",
+  "source": "https://science.nasa.gov/photojournal/curiositys-360-degree-view-atop-mont-mercou/",
+  "imageUrl": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia24/pia24626/PIA24626.jpg",
+  "width": 29163,
+  "height": 7891,
+  "capture": "15 Apr 2021 \u00b7 Sol 3090",
+  "processing": "NASA white-balanced mosaic; colors approximate Earth daylight illumination, not unprocessed Martian sky color.",
+  "initialCenterY": 0.5,
+  "type": "pano",
+  "haov": 360,
+  "projection": "published-mosaic",
+  "viewer": "tiled-mosaic",
+  "tileSize": 512,
+  "levels": [
+    {
+      "level": 0,
+      "width": 1823,
+      "height": 493,
+      "extension": "jpg"
+    },
+    {
+      "level": 1,
+      "width": 3646,
+      "height": 987,
+      "extension": "jpg"
+    },
+    {
+      "level": 2,
+      "width": 7291,
+      "height": 1973,
+      "extension": "jpg"
+    },
+    {
+      "level": 3,
+      "width": 14582,
+      "height": 3946,
+      "extension": "jpg"
+    },
+    {
+      "level": 4,
+      "width": 29163,
+      "height": 7891,
+      "extension": "webp"
+    }
+  ],
+  "tileRoot": "assets/panoramas/PIA24626",
+  "src": "assets/panoramas/PIA24626/preview.jpg",
+  "thumb": "assets/panoramas/PIA24626/thumb.jpg",
+  "sourceSha256": "c4ab02320276626ca1c5332cbccd4c8e4dea9b2d49ccb4dc6b2bfb2f334f309c",
+  "nativeTiles": "lossless WebP crops of decoded NASA JPEG; unchanged source projection and gaps"
+}

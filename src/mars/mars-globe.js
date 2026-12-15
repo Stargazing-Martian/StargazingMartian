@@ -12,7 +12,7 @@ import { createMissionSelection } from '../missions/mission-selection.js?v=27';
 import { createRouteLayer, loadRoutes } from '../routes/route-layer.js?v=30';
 import { createRouteEndpoints } from '../routes/route-endpoints.js?v=3';
 import { createMissionPanel } from '../ui/mission-panel.js?v=6';
-import { createPhotoViewer } from '../ui/photo-viewer.js?v=6';
+import { createPhotoViewer } from '../ui/photo-viewer.js?v=7';
 import { createCorridorLayer, loadCorridors } from '../network/corridor-layer.js?v=5';
 import { createMapModePicker } from '../ui/map-mode-picker.js?v=3';
 import { createAbout } from '../ui/about.js?v=1';
@@ -69,6 +69,17 @@ createAbout();
         useBrowserRecommendedResolution: false
     });
 
+    let resumeMapLoop;
+    document.addEventListener('stargazing:photo-viewer', ({ detail }) => {
+        if (detail.visible) {
+            resumeMapLoop ??= viewer.useDefaultRenderLoop;
+            viewer.useDefaultRenderLoop = false;
+        } else if (resumeMapLoop !== undefined) {
+            viewer.useDefaultRenderLoop = resumeMapLoop && !document.hidden;
+            resumeMapLoop = undefined;
+            viewer.resize(); viewer.scene.requestRender();
+        }
+    });
     void createMarsSkybox(viewer).catch(error => {
         console.error('Mars skybox could not be loaded', error);
         document.getElementById('skybox-error').hidden = false;
@@ -274,8 +285,8 @@ createAbout();
     });
     setTimeout(reveal, 3000);
     document.addEventListener('visibilitychange', () => {
-        viewer.useDefaultRenderLoop = !document.hidden;
-        if (!document.hidden) { viewer.resize(); viewer.scene.requestRender(); }
+        viewer.useDefaultRenderLoop = !document.hidden && resumeMapLoop === undefined;
+        if (viewer.useDefaultRenderLoop) { viewer.resize(); viewer.scene.requestRender(); }
     });
 
     // Enabled on every host, including GitHub Pages. The source lives in site-config.js.

@@ -1,0 +1,54 @@
+{
+  "mission": "opportunity",
+  "id": "PIA03270",
+  "title": "Erebus Rim \u00b7 Opportunity",
+  "credit": "NASA/JPL-Caltech/Cornell",
+  "source": "https://science.nasa.gov/photojournal/on-the-rim-of-erebus/",
+  "imageUrl": "https://images-assets.nasa.gov/image/PIA03270/PIA03270~orig.jpg",
+  "width": 22780,
+  "height": 5996,
+  "capture": "23 Nov\u20135 Dec 2005 \u00b7 Sols 652\u2013663",
+  "processing": "NASA approximate true-color cylindrical mosaic. NASA removed sky seams; this app preserves the published image.",
+  "type": "pano",
+  "haov": 360,
+  "projection": "published-mosaic",
+  "viewer": "tiled-mosaic",
+  "tileSize": 512,
+  "levels": [
+    {
+      "level": 0,
+      "width": 1424,
+      "height": 375,
+      "extension": "jpg"
+    },
+    {
+      "level": 1,
+      "width": 2848,
+      "height": 750,
+      "extension": "jpg"
+    },
+    {
+      "level": 2,
+      "width": 5695,
+      "height": 1499,
+      "extension": "jpg"
+    },
+    {
+      "level": 3,
+      "width": 11390,
+      "height": 2998,
+      "extension": "jpg"
+    },
+    {
+      "level": 4,
+      "width": 22780,
+      "height": 5996,
+      "extension": "webp"
+    }
+  ],
+  "tileRoot": "assets/panoramas/PIA03270",
+  "src": "assets/panoramas/PIA03270/preview.jpg",
+  "thumb": "assets/panoramas/PIA03270/thumb.jpg",
+  "sourceSha256": "00f393d652009b1098239d25d34f5874773913ebe96c99a19a005bec7b325f39",
+  "nativeTiles": "lossless WebP crops of decoded NASA JPEG; unchanged source projection and gaps"
+}

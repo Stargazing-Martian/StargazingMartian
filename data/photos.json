@@ -1,61 +1,115 @@
 {
  "perseverance": [
   {
-   "id": "PIA24264",
-   "type": "pano",
-   "title": "Mastcam-Z's First 360-Degree Panorama",
-   "credit": "NASA/JPL-Caltech/MSSS/ASU",
-   "src": "assets/photos/PIA24264.jpg",
-   "thumb": "assets/photos/PIA24264-thumb.jpg",
-   "source": "https://images.nasa.gov/details/PIA24264",
-   "haov": 360,
-   "vaov": 95.5
-  },
-  {
-   "id": "PIA26369",
-   "type": "pano",
-   "title": "Perseverance Captures 'Bright Angel' in 360 Degrees",
+   "mission": "perseverance",
+   "id": "PIA24663",
+   "title": "Van Zyl Overlook · Perseverance",
    "credit": "NASA/JPL-Caltech/ASU/MSSS",
-   "src": "assets/photos/PIA26369.jpg",
-   "thumb": "assets/photos/PIA26369-thumb.jpg",
-   "source": "https://images.nasa.gov/details/PIA26369",
-   "haov": 360,
-   "vaov": 88.0
-  },
-  {
-   "id": "PIA24422",
+   "source": "https://science.nasa.gov/photojournal/mastcam-zs-360-degree-view-of-van-zyl-overlook/",
+   "imageUrl": "https://images-assets.nasa.gov/image/PIA24663/PIA24663~orig.jpg",
+   "width": 23265,
+   "height": 5165,
+   "capture": "15–26 Apr 2021 · Sols 53–64",
+   "processing": "NASA color mosaic. NASA smoothed and expanded sky coverage and filled a few near-field patches from other rover images; this app adds no fill.",
    "type": "pano",
-   "title": "Perseverance Navcams 360-Degree Panorama",
-   "credit": "NASA/JPL-Caltech",
-   "src": "assets/photos/PIA24422.jpg",
-   "thumb": "assets/photos/PIA24422-thumb.jpg",
-   "source": "https://images.nasa.gov/details/PIA24422",
    "haov": 360,
-   "vaov": 106.2
+   "projection": "published-mosaic",
+   "viewer": "tiled-mosaic",
+   "tileSize": 512,
+   "levels": [
+    {
+     "level": 0,
+     "width": 1455,
+     "height": 323,
+     "extension": "jpg"
+    },
+    {
+     "level": 1,
+     "width": 2909,
+     "height": 646,
+     "extension": "jpg"
+    },
+    {
+     "level": 2,
+     "width": 5817,
+     "height": 1291,
+     "extension": "jpg"
+    },
+    {
+     "level": 3,
+     "width": 11633,
+     "height": 2583,
+     "extension": "jpg"
+    },
+    {
+     "level": 4,
+     "width": 23265,
+     "height": 5165,
+     "extension": "webp"
+    }
+   ],
+   "tileRoot": "assets/panoramas/PIA24663",
+   "src": "assets/panoramas/PIA24663/preview.jpg",
+   "thumb": "assets/panoramas/PIA24663/thumb.jpg",
+   "sourceSha256": "5df955f61cd471377ade2370d568eb6cf306e25948f24d19b5e980d9efc8e798",
+   "nativeTiles": "lossless WebP crops of decoded NASA JPEG; unchanged source projection and gaps"
   }
  ],
  "curiosity": [
   {
-   "id": "PIA20332",
-   "type": "pano",
-   "title": "Full-Circle Vista from Naukluft Plateau on Mars",
+   "mission": "curiosity",
+   "id": "PIA24626",
+   "title": "Atop Mont Mercou · Curiosity",
    "credit": "NASA/JPL-Caltech/MSSS",
-   "src": "assets/photos/PIA20332.jpg",
-   "thumb": "assets/photos/PIA20332-thumb.jpg",
-   "source": "https://images.nasa.gov/details/PIA20332",
-   "haov": 360,
-   "vaov": 82.7
-  },
-  {
-   "id": "PIA16029",
+   "source": "https://science.nasa.gov/photojournal/curiositys-360-degree-view-atop-mont-mercou/",
+   "imageUrl": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia24/pia24626/PIA24626.jpg",
+   "width": 29163,
+   "height": 7891,
+   "capture": "15 Apr 2021 · Sol 3090",
+   "processing": "NASA white-balanced mosaic; colors approximate Earth daylight illumination, not unprocessed Martian sky color.",
    "type": "pano",
-   "title": "Gale Crater Vista, in Glorious Color",
-   "credit": "NASA/JPL-Caltech/MSSS",
-   "src": "assets/photos/PIA16029.jpg",
-   "thumb": "assets/photos/PIA16029-thumb.jpg",
-   "source": "https://images.nasa.gov/details/PIA16029",
    "haov": 360,
-   "vaov": 74.4
+   "projection": "published-mosaic",
+   "viewer": "tiled-mosaic",
+   "tileSize": 512,
+   "levels": [
+    {
+     "level": 0,
+     "width": 1823,
+     "height": 493,
+     "extension": "jpg"
+    },
+    {
+     "level": 1,
+     "width": 3646,
+     "height": 987,
+     "extension": "jpg"
+    },
+    {
+     "level": 2,
+     "width": 7291,
+     "height": 1973,
+     "extension": "jpg"
+    },
+    {
+     "level": 3,
+     "width": 14582,
+     "height": 3946,
+     "extension": "jpg"
+    },
+    {
+     "level": 4,
+     "width": 29163,
+     "height": 7891,
+     "extension": "webp"
+    }
+   ],
+   "tileRoot": "assets/panoramas/PIA24626",
+   "src": "assets/panoramas/PIA24626/preview.jpg",
+   "thumb": "assets/panoramas/PIA24626/thumb.jpg",
+   "sourceSha256": "c4ab02320276626ca1c5332cbccd4c8e4dea9b2d49ccb4dc6b2bfb2f334f309c",
+   "nativeTiles": "lossless WebP crops of decoded NASA JPEG; unchanged source projection and gaps",
+   "initialCenterY": 0.5
   },
   {
    "id": "PIA16077",
@@ -69,63 +123,158 @@
  ],
  "opportunity": [
   {
-   "id": "PIA11754",
+   "mission": "opportunity",
+   "id": "PIA03270",
+   "title": "Erebus Rim · Opportunity",
+   "credit": "NASA/JPL-Caltech/Cornell",
+   "source": "https://science.nasa.gov/photojournal/on-the-rim-of-erebus/",
+   "imageUrl": "https://images-assets.nasa.gov/image/PIA03270/PIA03270~orig.jpg",
+   "width": 22780,
+   "height": 5996,
+   "capture": "23 Nov–5 Dec 2005 · Sols 652–663",
+   "processing": "NASA approximate true-color cylindrical mosaic. NASA removed sky seams; this app preserves the published image.",
    "type": "pano",
-   "title": "Full-Circle Santorini Panorama from Opportunity",
-   "credit": "NASA/JPL/Cornell University",
-   "src": "assets/photos/PIA11754.jpg",
-   "thumb": "assets/photos/PIA11754-thumb.jpg",
-   "source": "https://images.nasa.gov/details/PIA11754",
    "haov": 360,
-   "vaov": 62.3
-  },
-  {
-   "id": "PIA16122",
-   "type": "pano",
-   "title": "Opportunity Surroundings on 3,000th Sol",
-   "credit": "NASA/JPL-Caltech",
-   "src": "assets/photos/PIA16122.jpg",
-   "thumb": "assets/photos/PIA16122-thumb.jpg",
-   "source": "https://images.nasa.gov/details/PIA16122",
-   "haov": 360,
-   "vaov": 46.2
+   "projection": "published-mosaic",
+   "viewer": "tiled-mosaic",
+   "tileSize": 512,
+   "levels": [
+    {
+     "level": 0,
+     "width": 1424,
+     "height": 375,
+     "extension": "jpg"
+    },
+    {
+     "level": 1,
+     "width": 2848,
+     "height": 750,
+     "extension": "jpg"
+    },
+    {
+     "level": 2,
+     "width": 5695,
+     "height": 1499,
+     "extension": "jpg"
+    },
+    {
+     "level": 3,
+     "width": 11390,
+     "height": 2998,
+     "extension": "jpg"
+    },
+    {
+     "level": 4,
+     "width": 22780,
+     "height": 5996,
+     "extension": "webp"
+    }
+   ],
+   "tileRoot": "assets/panoramas/PIA03270",
+   "src": "assets/panoramas/PIA03270/preview.jpg",
+   "thumb": "assets/panoramas/PIA03270/thumb.jpg",
+   "sourceSha256": "00f393d652009b1098239d25d34f5874773913ebe96c99a19a005bec7b325f39",
+   "nativeTiles": "lossless WebP crops of decoded NASA JPEG; unchanged source projection and gaps"
   }
  ],
  "spirit": [
   {
-   "id": "PIA11746",
+   "mission": "spirit",
+   "id": "PIA03095",
+   "title": "Everest · Husband Hill · Spirit",
+   "credit": "NASA/JPL-Caltech/Cornell",
+   "source": "https://science.nasa.gov/photojournal/everest-panorama-20-20-vision/",
+   "imageUrl": "https://images-assets.nasa.gov/image/PIA03095/PIA03095~orig.jpg",
+   "width": 22348,
+   "height": 2697,
+   "capture": "1–3 Oct 2005 · Sols 620–622",
+   "processing": "NASA approximate true-color mosaic. Sky changes between exposures and colored dust-devil artifacts are preserved; NASA did not smooth this sky.",
    "type": "pano",
-   "title": "Full-Circle Bonestell Panorama from Spirit",
-   "credit": "NASA/JPL/Cornell University",
-   "src": "assets/photos/PIA11746.jpg",
-   "thumb": "assets/photos/PIA11746-thumb.jpg",
-   "source": "https://images.nasa.gov/details/PIA11746",
    "haov": 360,
-   "vaov": 69.7
-  },
-  {
-   "id": "PIA16440",
-   "type": "pano",
-   "title": "Spirit Mars Rover in McMurdo Panorama",
-   "credit": "NASA/JPL-Caltech/Cornell Univ./Arizona State Univ.",
-   "src": "assets/photos/PIA16440.jpg",
-   "thumb": "assets/photos/PIA16440-thumb.jpg",
-   "source": "https://images.nasa.gov/details/PIA16440",
-   "haov": 360,
-   "vaov": 101.8
+   "projection": "published-mosaic",
+   "viewer": "tiled-mosaic",
+   "tileSize": 512,
+   "levels": [
+    {
+     "level": 0,
+     "width": 1397,
+     "height": 169,
+     "extension": "jpg"
+    },
+    {
+     "level": 1,
+     "width": 2794,
+     "height": 337,
+     "extension": "jpg"
+    },
+    {
+     "level": 2,
+     "width": 5587,
+     "height": 674,
+     "extension": "jpg"
+    },
+    {
+     "level": 3,
+     "width": 11174,
+     "height": 1348,
+     "extension": "jpg"
+    },
+    {
+     "level": 4,
+     "width": 22348,
+     "height": 2697,
+     "extension": "webp"
+    }
+   ],
+   "tileRoot": "assets/panoramas/PIA03095",
+   "src": "assets/panoramas/PIA03095/preview.jpg",
+   "thumb": "assets/panoramas/PIA03095/thumb.jpg",
+   "sourceSha256": "e2ad31142f902b4a6c9184413d72deec64062d911aafbf880892ddcc762b9409",
+   "nativeTiles": "lossless WebP crops of decoded NASA JPEG; unchanged source projection and gaps"
   }
  ],
  "pathfinder": [
   {
-   "id": "PIA00662",
-   "type": "pano",
-   "title": "360-degree b/w Monster",
+   "mission": "pathfinder",
+   "id": "PIA01466",
+   "title": "Improved Color Gallery Panorama · Pathfinder",
    "credit": "NASA/JPL",
-   "src": "assets/photos/PIA00662.jpg",
-   "thumb": "assets/photos/PIA00662-thumb.jpg",
-   "source": "https://images.nasa.gov/details/PIA00662",
+   "source": "https://science.nasa.gov/photojournal/improved-mpf-360-degree-color-panorama/",
+   "imageUrl": "https://images-assets.nasa.gov/image/PIA01466/PIA01466~orig.jpg",
+   "width": 6222,
+   "height": 1086,
+   "capture": "1997 · Sols 8–10",
+   "processing": "NASA geometrically improved, color-enhanced Gallery panorama. Published retouching / composite boundaries remain part of the source.",
+   "type": "pano",
    "haov": 360,
-   "vaov": 63.8
+   "projection": "published-mosaic",
+   "viewer": "tiled-mosaic",
+   "tileSize": 512,
+   "levels": [
+    {
+     "level": 0,
+     "width": 1556,
+     "height": 272,
+     "extension": "jpg"
+    },
+    {
+     "level": 1,
+     "width": 3111,
+     "height": 543,
+     "extension": "jpg"
+    },
+    {
+     "level": 2,
+     "width": 6222,
+     "height": 1086,
+     "extension": "webp"
+    }
+   ],
+   "tileRoot": "assets/panoramas/PIA01466",
+   "src": "assets/panoramas/PIA01466/preview.jpg",
+   "thumb": "assets/panoramas/PIA01466/thumb.jpg",
+   "sourceSha256": "924b3e12ff4b7b750e9831386daac479164fba932ea6dd49f023f38f19a924c8",
+   "nativeTiles": "lossless WebP crops of decoded NASA JPEG; unchanged source projection and gaps"
   },
   {
    "id": "PIA01409",
@@ -197,15 +346,60 @@
  ],
  "phoenix": [
   {
-   "id": "PIA13804",
-   "type": "pano",
-   "title": "Mars Panorama of Phoenix Landing Site and Lander Deck",
+   "mission": "phoenix",
+   "id": "PIA11734",
+   "title": "Northern Plains · Phoenix",
    "credit": "NASA/JPL-Caltech/University of Arizona/Texas A&M University",
-   "src": "assets/photos/PIA13804.jpg",
-   "thumb": "assets/photos/PIA13804-thumb.jpg",
-   "source": "https://images.nasa.gov/details/PIA13804",
+   "source": "https://images.nasa.gov/details/PIA11734",
+   "imageUrl": "https://images-assets.nasa.gov/image/PIA11734/PIA11734~orig.jpg",
+   "width": 26642,
+   "height": 6250,
+   "capture": "2008 · first weeks after the 25 May landing",
+   "processing": "NASA approximately true-color full-circle mosaic assembled from more than 400 images. No single capture day is assigned.",
+   "type": "pano",
    "haov": 360,
-   "vaov": 85.0
+   "projection": "published-mosaic",
+   "viewer": "tiled-mosaic",
+   "tileSize": 512,
+   "levels": [
+    {
+     "level": 0,
+     "width": 1666,
+     "height": 391,
+     "extension": "jpg"
+    },
+    {
+     "level": 1,
+     "width": 3331,
+     "height": 781,
+     "extension": "jpg"
+    },
+    {
+     "level": 2,
+     "width": 6661,
+     "height": 1563,
+     "extension": "jpg"
+    },
+    {
+     "level": 3,
+     "width": 13321,
+     "height": 3125,
+     "extension": "jpg"
+    },
+    {
+     "level": 4,
+     "width": 26642,
+     "height": 6250,
+     "extension": "webp"
+    }
+   ],
+   "tileRoot": "assets/panoramas/PIA11734",
+   "src": "assets/panoramas/PIA11734/preview.jpg",
+   "thumb": "assets/panoramas/PIA11734/thumb.jpg",
+   "sourceSha256": "0613f1ce26b10c3ee3951a0b7036917e2e8aae22f8c4302ca2bf5e662f4f716b",
+   "nativeTiles": "lossless WebP crops of decoded NASA JPEG; unchanged source projection and gaps",
+   "initialZoom": 6,
+   "initialCenterY": 0.2
   }
  ],
  "insight": [

@@ -1,0 +1,54 @@
+{
+  "mission": "spirit",
+  "id": "PIA03095",
+  "title": "Everest \u00b7 Husband Hill \u00b7 Spirit",
+  "credit": "NASA/JPL-Caltech/Cornell",
+  "source": "https://science.nasa.gov/photojournal/everest-panorama-20-20-vision/",
+  "imageUrl": "https://images-assets.nasa.gov/image/PIA03095/PIA03095~orig.jpg",
+  "width": 22348,
+  "height": 2697,
+  "capture": "1\u20133 Oct 2005 \u00b7 Sols 620\u2013622",
+  "processing": "NASA approximate true-color mosaic. Sky changes between exposures and colored dust-devil artifacts are preserved; NASA did not smooth this sky.",
+  "type": "pano",
+  "haov": 360,
+  "projection": "published-mosaic",
+  "viewer": "tiled-mosaic",
+  "tileSize": 512,
+  "levels": [
+    {
+      "level": 0,
+      "width": 1397,
+      "height": 169,
+      "extension": "jpg"
+    },
+    {
+      "level": 1,
+      "width": 2794,
+      "height": 337,
+      "extension": "jpg"
+    },
+    {
+      "level": 2,
+      "width": 5587,
+      "height": 674,
+      "extension": "jpg"
+    },
+    {
+      "level": 3,
+      "width": 11174,
+      "height": 1348,
+      "extension": "jpg"
+    },
+    {
+      "level": 4,
+      "width": 22348,
+      "height": 2697,
+      "extension": "webp"
+    }
+  ],
+  "tileRoot": "assets/panoramas/PIA03095",
+  "src": "assets/panoramas/PIA03095/preview.jpg",
+  "thumb": "assets/panoramas/PIA03095/thumb.jpg",
+  "sourceSha256": "e2ad31142f902b4a6c9184413d72deec64062d911aafbf880892ddcc762b9409",
+  "nativeTiles": "lossless WebP crops of decoded NASA JPEG; unchanged source projection and gaps"
+}

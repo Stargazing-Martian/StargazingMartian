@@ -625,6 +625,15 @@ body {
 .photo-viewer[data-type="flat"] .photo-viewer__title { font-size: 15px; }
 .photo-viewer[data-type="flat"] .photo-viewer__close { width: 32px; height: 32px; font-size: 20px; }
 .photo-viewer:not([data-type="pano"]) .photo-viewer__hint { display: none; }
+.photo-viewer__tools { display: flex; gap: 6px; pointer-events: auto; }
+.photo-viewer__tools[hidden], .photo-viewer__source[hidden] { display: none; }
+.photo-viewer__tools button { padding: 8px 12px; border: 1px solid #ffffff55; border-radius: 8px; color: white; background: #151311dd; cursor: pointer; }
+.photo-viewer__source { pointer-events: auto; font-size: 12px; margin-top: 8px; max-width: 680px; }
+.photo-viewer__source summary { cursor: pointer; }
+.photo-viewer__source p { padding: 10px; background: #151311ee; border-radius: 8px; }
+.photo-viewer__hint { max-width: calc(100vw - 32px); width: max-content; white-space: normal; text-align: center; }
+.photo-viewer__fallback { width: 100%; height: 100%; object-fit: contain; }
+@media (max-width: 600px) { .photo-viewer__title { font-size: 17px; } .photo-viewer__tools { position: absolute; right: 16px; top: 80px; } }
 @keyframes peek-fade { from { opacity: 0; } }
 @keyframes peek-in { from { opacity: 0; transform: scale(.94) translateY(8px); } }
 

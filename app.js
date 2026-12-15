@@ -1,1 +1,1 @@
-import './src/mars/mars-globe.js?v=59';
+import './src/mars/mars-globe.js?v=60';

@@ -1,0 +1,42 @@
+{
+  "mission": "pathfinder",
+  "id": "PIA01466",
+  "title": "Improved Color Gallery Panorama \u00b7 Pathfinder",
+  "credit": "NASA/JPL",
+  "source": "https://science.nasa.gov/photojournal/improved-mpf-360-degree-color-panorama/",
+  "imageUrl": "https://images-assets.nasa.gov/image/PIA01466/PIA01466~orig.jpg",
+  "width": 6222,
+  "height": 1086,
+  "capture": "1997 \u00b7 Sols 8\u201310",
+  "processing": "NASA geometrically improved, color-enhanced Gallery panorama. Published retouching / composite boundaries remain part of the source.",
+  "type": "pano",
+  "haov": 360,
+  "projection": "published-mosaic",
+  "viewer": "tiled-mosaic",
+  "tileSize": 512,
+  "levels": [
+    {
+      "level": 0,
+      "width": 1556,
+      "height": 272,
+      "extension": "jpg"
+    },
+    {
+      "level": 1,
+      "width": 3111,
+      "height": 543,
+      "extension": "jpg"
+    },
+    {
+      "level": 2,
+      "width": 6222,
+      "height": 1086,
+      "extension": "webp"
+    }
+  ],
+  "tileRoot": "assets/panoramas/PIA01466",
+  "src": "assets/panoramas/PIA01466/preview.jpg",
+  "thumb": "assets/panoramas/PIA01466/thumb.jpg",
+  "sourceSha256": "924b3e12ff4b7b750e9831386daac479164fba932ea6dd49f023f38f19a924c8",
+  "nativeTiles": "lossless WebP crops of decoded NASA JPEG; unchanged source projection and gaps"
+}
